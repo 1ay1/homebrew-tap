@@ -17,16 +17,16 @@ class Agentty < Formula
   desc "Blazing-fast Claude in your terminal — sandboxed, airgap-capable, single static binary"
   homepage "https://github.com/agentty-org/agentty"
   license "MIT"
-  version "0.9.74"
+  version "0.9.76"
 
   on_linux do
     on_arm do
       url "https://github.com/agentty-org/agentty/releases/download/v#{version}/agentty-linux-aarch64"
-      sha256 "cf0ed3c592c7762db195ca368ab2a4533d90bfe951df338d8227e8d76516f390"
+      sha256 "89ebc199252c9b62f0a10ab682271a55d8b562afdc6bdd0754d9b951ece98af1"
     end
     on_intel do
       url "https://github.com/agentty-org/agentty/releases/download/v#{version}/agentty-linux-x86_64"
-      sha256 "9a02b332e1b31a91798481fdd582710ec3f52d8b69207762acf001be3885a086"
+      sha256 "92c48e52c28f570926e41af385bfc674a07d555d30bbaf6a323eabc7a38f38ef"
     end
 
     def install
@@ -41,11 +41,11 @@ class Agentty < Formula
   on_macos do
     on_arm do
       url "https://github.com/agentty-org/agentty/releases/download/v#{version}/agentty-macos-arm64"
-      sha256 "fcc7ea122f15e082c10c323ab69101a97da5e69f418e6866a6267828b7a492b1"
+      sha256 "dbd285a6f392338eb555123ecd83a28bfe28c15590b8e076c115dc173b10d661"
     end
     on_intel do
       url "https://github.com/agentty-org/agentty/releases/download/v#{version}/agentty-macos-x86_64"
-      sha256 "000f11e24e02169e4892df62a13745b36bb165000bc469e576a3069453356c06"
+      sha256 "df22b0c368ffa49f114757f6f4380ddb865063473995344bbc668c54b6ddd75a"
     end
 
     def install
