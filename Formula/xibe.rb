@@ -44,6 +44,10 @@ class Xibe < Formula
       url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-macos-arm64"
       sha256 "677120e3dd6ef0d4283dbb7414af49be26d14c5682f1d37ff5eda420d7c6d0ef"
     end
+    on_intel do
+      url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-macos-x86_64"
+      sha256 "247ad20bd15a58f7a16d4ceb095859dec83f515f565821d6e0d73e2b36a58054"
+    end
 
     def install
       bin.install Dir["xibe-*"].first => "xibe"
