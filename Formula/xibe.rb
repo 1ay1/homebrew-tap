@@ -17,16 +17,16 @@ class Xibe < Formula
   desc "Blazing-fast Claude in your terminal — sandboxed, airgap-capable, single static binary"
   homepage "https://github.com/xibe-ai/xibe"
   license "MIT"
-  version "0.9.87"
+  version "0.9.88"
 
   on_linux do
     on_arm do
       url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-linux-aarch64"
-      sha256 "328abb818677e28267512c5af0927130dd282904ad78bd1e3c83ea28ed1b89c2"
+      sha256 "8d0dc560518c5ac0adcdfc8326712ce3417a61f00ffca91f6c659be14c189351"
     end
     on_intel do
       url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-linux-x86_64"
-      sha256 "e1bb03a2fa430e9d228fd80725476d7cc4aadeeb1f59a2fc5fc2a98c65958eba"
+      sha256 "3b5071297f394f08d06293c5d0bc9d821867dbc210e4a54b2e44a3ff1ec7003e"
     end
 
     def install
@@ -42,11 +42,11 @@ class Xibe < Formula
   on_macos do
     on_arm do
       url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-macos-arm64"
-      sha256 "83db0323fd7b70f51f69725118cf2655ac02847fd1af11ef5441d71205071138"
+      sha256 "2cb0d4cabaf34e282893f36c9961677933079d78d80791143e27609d3422b400"
     end
     on_intel do
       url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-macos-x86_64"
-      sha256 "530534edfbb5669f807a63c8f96940f366eaa671a73ce7a16551cd71f05bef88"
+      sha256 "d11f97e75465d335cdc8460d7d58785b2da87434892d01750beed15c905b75ed"
     end
 
     def install
