@@ -45,11 +45,8 @@ class Xibe < Formula
       sha256 "3d1e06787b5cc2b1d058612b64258306cc25155cdf3d67373b7cdf85442147a7"
     end
     on_intel do
-      # The Intel Mac build of this release is still running. Until it
-      # lands this is the previous one, so the formula stays loadable.
-      version "0.9.89"
-      url "https://github.com/xibe-ai/xibe/releases/download/v0.9.89/xibe-macos-x86_64"
-      sha256 "ab11b4ed0bda3cb0d9b1749c1f51dc54c4c0c9bfdf961cd10aaaef0a3da2304a"
+      url "https://github.com/xibe-ai/xibe/releases/download/v#{version}/xibe-macos-x86_64"
+      sha256 "adae139530aa7fd4cb0057efe052dbb7df1aaa6b56b3c93035ee1ad1a485763a"
     end
 
     def install
